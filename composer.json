@@ -1,82 +1,82 @@
 {
-    "name": "konradmichalik/php-ico-file-loader",
-    "description": "Powerful PHP package for reading and converting .ico files, perfect for handling website favicons",
-    "license": "MIT",
-    "version": "0.4.0",
-    "keywords": [
-        "ico",
-        "icon",
-        "favicon",
-        "extract",
-        "load",
-        "convert"
-    ],
-    "authors": [
-        {
-            "name": "Konrad Michalik",
-            "email": "hej@konradmichalik.dev",
-            "role": "Maintainer"
-        }
-    ],
-    "require": {
-        "php": "~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
-        "ext-gd": "*"
-    },
-    "require-dev": {
-        "armin/editorconfig-cli": "^1.0 || ^2.0",
-        "ergebnis/composer-normalize": "^2.44",
-        "konradmichalik/php-cs-fixer-preset": "^0.1",
-        "konradmichalik/php-doc-block-header-fixer": "^0.3",
-        "phpstan/phpstan": "^2.0",
-        "phpstan/phpstan-phpunit": "^2.0",
-        "phpstan/phpstan-symfony": "^2.0",
-        "phpunit/phpunit": "^10.2 || ^11.0 || ^12.0",
-        "rector/rector": "^2.2"
-    },
-    "autoload": {
-        "psr-4": {
-            "KonradMichalik\\PhpIcoFileLoader\\": "src"
-        }
-    },
-    "autoload-dev": {
-        "psr-4": {
-            "KonradMichalik\\PhpIcoFileLoader\\Tests\\": "tests"
-        }
-    },
-    "config": {
-        "allow-plugins": {
-            "ergebnis/composer-normalize": true
-        },
-        "platform": {
-            "php": "8.1"
-        }
-    },
-    "scripts": {
-        "fix": [
-            "@fix:composer",
-            "@fix:editorconfig",
-            "@fix:php"
-        ],
-        "fix:composer": "@composer normalize",
-        "fix:editorconfig": "@lint:editorconfig --fix",
-        "fix:php": "php-cs-fixer fix",
-        "lint": [
-            "@lint:composer",
-            "@lint:editorconfig",
-            "@lint:php"
-        ],
-        "lint:composer": "@fix:composer --dry-run",
-        "lint:editorconfig": "ec",
-        "lint:php": "@fix:php --dry-run -vvv",
-        "migration": [
-            "@migration:rector"
-        ],
-        "migration:rector": "rector process -c rector.php",
-        "sca": [
-            "@sca:php"
-        ],
-        "sca:php": "phpstan analyse --memory-limit=2G",
-        "test": "@test:coverage --no-coverage",
-        "test:coverage": "XDEBUG_MODE=coverage phpunit -c phpunit.xml"
-    }
+	"name": "konradmichalik/php-ico-file-loader",
+	"description": "Powerful PHP package for reading and converting .ico files, perfect for handling website favicons",
+	"license": "MIT",
+	"version": "0.4.0",
+	"keywords": [
+		"ico",
+		"icon",
+		"favicon",
+		"extract",
+		"load",
+		"convert"
+	],
+	"authors": [
+		{
+			"name": "Konrad Michalik",
+			"email": "hej@konradmichalik.dev",
+			"role": "Maintainer"
+		}
+	],
+	"require": {
+		"php": "~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0",
+		"ext-gd": "*"
+	},
+	"require-dev": {
+		"armin/editorconfig-cli": "^1.0 || ^2.0",
+		"ergebnis/composer-normalize": "^2.44",
+		"konradmichalik/php-cs-fixer-preset": "^0.1",
+		"konradmichalik/php-doc-block-header-fixer": "^0.3",
+		"phpstan/phpstan": "^2.0",
+		"phpstan/phpstan-phpunit": "^2.0",
+		"phpstan/phpstan-symfony": "^2.0",
+		"phpunit/phpunit": "^10.2 || ^11.0 || ^12.0",
+		"rector/rector": "^2.2"
+	},
+	"autoload": {
+		"psr-4": {
+			"KonradMichalik\\PhpIcoFileLoader\\": "src"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"KonradMichalik\\PhpIcoFileLoader\\Tests\\": "tests"
+		}
+	},
+	"config": {
+		"allow-plugins": {
+			"ergebnis/composer-normalize": true
+		},
+		"platform": {
+			"php": "8.1"
+		}
+	},
+	"scripts": {
+		"fix": [
+			"@fix:composer",
+			"@fix:editorconfig",
+			"@fix:php"
+		],
+		"fix:composer": "@composer normalize",
+		"fix:editorconfig": "@lint:editorconfig --fix",
+		"fix:php": "php-cs-fixer fix",
+		"lint": [
+			"@lint:composer",
+			"@lint:editorconfig",
+			"@lint:php"
+		],
+		"lint:composer": "@fix:composer --dry-run",
+		"lint:editorconfig": "ec",
+		"lint:php": "@fix:php --dry-run -vvv",
+		"migration": [
+			"@migration:rector"
+		],
+		"migration:rector": "rector process -c rector.php",
+		"sca": [
+			"@sca:php"
+		],
+		"sca:php": "phpstan analyse --memory-limit=2G",
+		"test": "@test:coverage --no-coverage",
+		"test:coverage": "XDEBUG_MODE=coverage phpunit -c phpunit.xml"
+	}
 }
