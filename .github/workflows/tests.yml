@@ -1,12 +1,20 @@
 name: Tests
 on:
   push:
-    branches:
-      - '**'
+    branches: [main, 'renovate/**']
+  pull_request: ~
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   tests:
-    uses: konradmichalik/reusable-github-actions/.github/workflows/tests-php.yml@c460c0166a646cb65fd059c8d2f7d895ff3c787b # 0.1.0
+    uses: konradmichalik/reusable-github-actions/.github/workflows/tests-php.yml@4fc276155ef99a45885311ff9fb0971cf3ae72ab # 1.1.1
+    permissions:
+      contents: read
     with:
       php-versions: '["8.1", "8.2", "8.3", "8.4", "8.5"]'
       dependencies: '["highest", "lowest"]'

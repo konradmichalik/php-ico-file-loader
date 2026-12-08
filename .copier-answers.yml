@@ -1,0 +1,19 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+_commit: 0.1.1
+_src_path: git@github.com:konradmichalik/php-package-template.git
+author_email: hej@konradmichalik.dev
+author_name: Konrad Michalik
+cgl: true
+composer_name: konradmichalik/php-ico-file-loader
+copyright_year: 2025
+description: Powerful PHP package for reading and converting .ico files, perfect for
+    handling website favicons
+license: MIT
+maintainer: konradmichalik
+own_tests: false
+package_name: php-ico-file-loader
+php_max: '8.5'
+php_min: '8.1'
+php_namespace: KonradMichalik\PhpIcoFileLoader
+rector: true
+vendor: konradmichalik
