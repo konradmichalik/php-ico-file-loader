@@ -31,17 +31,17 @@ use function strlen;
  */
 class GdRenderer implements RendererInterface
 {
-    private const TRANSPARENT_WHITE_RED = 255;
-    private const TRANSPARENT_WHITE_GREEN = 255;
-    private const TRANSPARENT_WHITE_BLUE = 255;
-    private const TRANSPARENT_ALPHA = 127;
-    private const ROW_ALIGNMENT = 32;
-    private const LOW_NIBBLE_MASK = 0x0F;
-    private const HIGH_NIBBLE_MASK = 0xF0;
-    private const NIBBLE_SHIFT = 4;
-    private const ALPHA_SHIFT = 24;
-    private const RED_SHIFT = 16;
-    private const GREEN_SHIFT = 8;
+    private const int TRANSPARENT_WHITE_RED = 255;
+    private const int TRANSPARENT_WHITE_GREEN = 255;
+    private const int TRANSPARENT_WHITE_BLUE = 255;
+    private const int TRANSPARENT_ALPHA = 127;
+    private const int ROW_ALIGNMENT = 32;
+    private const int LOW_NIBBLE_MASK = 0x0F;
+    private const int HIGH_NIBBLE_MASK = 0xF0;
+    private const int NIBBLE_SHIFT = 4;
+    private const int ALPHA_SHIFT = 24;
+    private const int RED_SHIFT = 16;
+    private const int GREEN_SHIFT = 8;
 
     public function __construct(private readonly int $maxPngPixels = IconImage::DEFAULT_MAX_PNG_PIXELS) {}
 

@@ -4,7 +4,7 @@
 
 `konradmichalik/php-ico-file-loader` is a PHP library for reading and converting `.ico` files, mainly website favicons. It supports 1, 4, 8, 24 and 32-bit icons, both BMP-based and PNG-embedded. It is a fork and further development of `lordelph/icofileloader`. Composer package type `library`.
 
-- PHP `~8.1` to `~8.6` (Composer platform pinned to 8.1), `ext-gd` is the only runtime dependency
+- PHP `~8.3` to `~8.6` (Composer platform pinned to 8.3), `ext-gd` is the only runtime dependency
 - Namespace `KonradMichalik\PhpIcoFileLoader\` maps to `src/`, tests use `KonradMichalik\PhpIcoFileLoader\Tests\` in `tests/`
 - MIT licensed
 
@@ -36,13 +36,13 @@ composer migration       # rector process -c rector.php
 
 - PHPUnit 10, 11 or 12, config in `phpunit.xml`, bootstrap `tests/bootstrap.php`, deprecations fail the run
 - Test classes extend `IcoTestCase`: `parseIcon($asset)` parses a fixture from `tests/assets/`, `assertImageLooksLike($expected, $im)` byte-compares a rendered PNG against a fixture. A missing fixture is generated and the test is skipped, delete a fixture to regenerate it
-- CI (`.github/workflows/tests.yml`) calls a reusable workflow from `konradmichalik/reusable-github-actions` on every push, across PHP 8.1 to 8.6 with `highest` and `lowest` dependencies. `cgl.yml` calls the matching reusable CGL workflow, whose steps are defined in that repository
+- CI (`.github/workflows/tests.yml`) calls a reusable workflow from `konradmichalik/reusable-github-actions` on every push, across PHP 8.3 to 8.6 with `highest` and `lowest` dependencies. `cgl.yml` calls the matching reusable CGL workflow, whose steps are defined in that repository
 
 ## Code style and linting
 
 - PHP CS Fixer with `konradmichalik/php-cs-fixer-preset` and `php-doc-block-header-fixer` (`.php-cs-fixer.php`)
 - PHPStan at level 8 over `src` and `tests`, with `phpstan-phpunit` and `phpstan-symfony`
-- Rector (`rector.php`) targets PHP 8.1 via `UP_TO_PHP_81`. Run it on demand via `composer migration`, it is not part of `composer lint`
+- Rector (`rector.php`) targets PHP 8.3 via `UP_TO_PHP_83`. Run it on demand via `composer migration`, it is not part of `composer lint`
 - `composer normalize` keeps `composer.json` sorted (`ergebnis/composer-normalize`)
 - EditorConfig checked with `ec` (`armin/editorconfig-cli`)
 - PHP files use `declare(strict_types=1);`

@@ -32,8 +32,8 @@ use function strlen;
  */
 final class GdRendererPaddingTest extends TestCase
 {
-    private const RED = 0xFF0000;
-    private const BLUE = 0x0000FF;
+    private const int RED = 0xFF0000;
+    private const int BLUE = 0x0000FF;
 
     public static function dimensionProvider(): Iterator
     {
