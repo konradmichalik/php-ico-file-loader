@@ -29,16 +29,16 @@ use function strlen;
  */
 class IcoParser implements ParserInterface
 {
-    private const PNG_SIGNATURE = 0x474E5089;
-    private const ICO_HEADER_SIZE = 6;
-    private const ICO_DIR_ENTRY_SIZE = 16;
-    private const BMP_INFO_HEADER_SIZE = 40;
-    private const ICO_TYPE_ICON = 1;
-    private const ICO_RESERVED = 0;
-    private const DEFAULT_COLOR_COUNT = 256;
-    private const DEFAULT_DIMENSION = 256;
-    private const MAX_ENTRIES = 256;
-    private const MAX_BMP_DIMENSION = 65535;
+    private const int PNG_SIGNATURE = 0x474E5089;
+    private const int ICO_HEADER_SIZE = 6;
+    private const int ICO_DIR_ENTRY_SIZE = 16;
+    private const int BMP_INFO_HEADER_SIZE = 40;
+    private const int ICO_TYPE_ICON = 1;
+    private const int ICO_RESERVED = 0;
+    private const int DEFAULT_COLOR_COUNT = 256;
+    private const int DEFAULT_DIMENSION = 256;
+    private const int MAX_ENTRIES = 256;
+    private const int MAX_BMP_DIMENSION = 65535;
 
     public function __construct(private readonly int $maxPngPixels = IconImage::DEFAULT_MAX_PNG_PIXELS) {}
 

@@ -31,8 +31,8 @@ use function strlen;
  */
 class IcoFileService
 {
-    private const MAX_FILE_SIZE = 10485760;
-    private const INVALID_ICON_MESSAGE = 'Invalid ICO file format';
+    private const int MAX_FILE_SIZE = 10485760;
+    private const string INVALID_ICON_MESSAGE = 'Invalid ICO file format';
 
     /**
      * IcoFileService constructor.
